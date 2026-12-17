@@ -15,7 +15,7 @@ correction_note: "The file had no verbatim text and its carve-out list was prese
 used_in:
   - "src/content/pages/aedilitian-remedies.md — voetstoots section"
 copyright: "© Consumer Goods and Services Ombud NPC (a private non-profit company accredited as an ombud under CPA s 82). Quoted, with the source named, under fair dealing for criticism and review, s 12(1)(b) Copyright Act 98 of 1978."
-updated: "2026-11-23"
+updated: "2026-12-17"
 ---
 
 # CGSO Advisory Note 11: Supply of Voetstoots Goods
@@ -70,4 +70,4 @@ The Note gives the s 51(1)(b) route (a term may not "waive or deprive a consumer
 
 ## Status
 
-The CGSO has taken all its Advisory Notes off its own website. Its advisory-notes page still reads, on 2026-11-17 (fetched live): *"Advisory Notes are under review, they will be reuploaded once the review is completed."* (raw capture kept on file). The Wayback capture of 2026-02-10 ([20260210143028](https://web.archive.org/web/20260210143028/https://www.cgso.org.za/advisory-notes/), opened 2026-11-23) already carries the same "under review" line and links no notes. The published text remains available on SAFLII as [2021] ZACGSO 11 (SAFLII title: "Advisory note 11: Supply of Voetstoots Goods [2021] ZACGSO 11 (1 March 2021)"), which is the copy relied on here. Cite it as the CGSO's published 2021 view, withdrawn from the CGSO site pending review, not as current CGSO guidance. A revised CGSO Code (GN 4264, GG 55719) takes effect on 1 December 2026; the Notes have not been re-issued under it as of 2026-11-17.
+The CGSO has taken all its Advisory Notes off its own website. Its advisory-notes page still reads, on 2026-11-17 (fetched live): *"Advisory Notes are under review, they will be reuploaded once the review is completed."* (raw capture kept on file). The Wayback capture of 2026-02-10 ([20260210143028](https://web.archive.org/web/20260210143028/https://www.cgso.org.za/advisory-notes/), opened 2026-11-23) already carries the same "under review" line and links no notes. The published text remains available on SAFLII as [2021] ZACGSO 11 (SAFLII title: "Advisory note 11: Supply of Voetstoots Goods [2021] ZACGSO 11 (1 March 2021)"), which is the copy relied on here. Cite it as the CGSO's published 2021 view, withdrawn from the CGSO site pending review, not as current CGSO guidance. A revised CGSO Code (GN 4264, GG 55719) took effect on 1 December 2026. On 2026-12-17 the advisory-notes page still showed the "under review" banner and did not list Advisory Note 11, so it has not been re-issued under the new Code.

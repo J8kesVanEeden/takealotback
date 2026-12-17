@@ -6,14 +6,14 @@ date: "2026-05-07"
 primary_url: "https://www.cgso.org.za/the-process/"
 wayback_url_earlier: "https://web.archive.org/web/20260507140055/https://www.cgso.org.za/the-process/"
 wayback_url_dated: "https://web.archive.org/web/20261008134137/https://www.cgso.org.za/the-process/"
-metaDescription: "CGSO's process page (snapshot): 15 business days for the supplier to respond; 60 business days to resolve under the 2015 Code. From 1 December 2026 the new Code (GG 55719) sets 60 days from the start of the CGSO's investigation."
+metaDescription: "CGSO's process page (snapshot): 15 business days for the supplier to respond; 60 business days to resolve under the 2015 Code. Since 1 December 2026 the new Code (GG 55719) sets 60 days from the start of the CGSO's investigation."
 retrieved: "2026-11-10"
 retrieved_by: "WebFetch on 2026-05-07; Wayback SPN snapshot captured same day."
 used_in:
   - "src/data/content.ts — ESCALATION (CGSO entry) timing addition"
   - "src/data/content.ts — CLAUSES[19] (inspection-assessment-delay) — 'CGSO 60-day benchmark' angle"
 copyright: "Published by an accredited ombud for public information. Quoted for criticism and review under s 12(1)(b) Copyright Act 98 of 1978."
-updated: "2026-11-23"
+updated: "2026-12-17"
 ---
 
 # CGSO complaint process: service standards & timing
@@ -39,7 +39,7 @@ The CGSO's published process page sets the timing benchmarks against which the s
 
 ### Industry Code (mentioned, not quoted in detail on the page)
 
-The page references "our industry Code" in connection with the 60-day standard. This is a reference to the **Consumer Goods and Services Industry Code of Conduct**, gazetted under CPA s 82 (March 2015), replaced from 1 December 2026 by the 2026 Code (GG 55719, GN 4264), whose cl 15.2.5.1 sets a target of "60 (sixty) days from commencement of an investigation"; see [cgso-code-2026.md](./cgso-code-2026.md). (Added 2026-11-18; this snapshot of the CGSO page predates the new Code.) Compulsory participation under the 2015 Code is the basis of *CGSO NPC v Voltex (Pty) Ltd* [2021] ZAGPPHC 309, already cited on the site.
+The page references "our industry Code" in connection with the 60-day standard. This is a reference to the **Consumer Goods and Services Industry Code of Conduct**, gazetted under CPA s 82 (March 2015), replaced on 1 December 2026 by the 2026 Code (GG 55719, GN 4264), whose cl 15.2.5.1 sets a target of "60 (sixty) days from commencement of an investigation"; see [cgso-code-2026.md](./cgso-code-2026.md). (Added 2026-11-18; this snapshot of the CGSO page predates the new Code. A copy of the page dated 2026-12-12, read on 2026-12-17, still says "60 business days", which is the 2015 figure.) Compulsory participation under the 2015 Code is the basis of *CGSO NPC v Voltex (Pty) Ltd* [2021] ZAGPPHC 309, already cited on the site.
 
 ## Site reliance
 
