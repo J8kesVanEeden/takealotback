@@ -18,7 +18,7 @@ used_in:
   - "src/content/pages/onus-of-proof.md — 'The CGSO view' section"
   - "src/data/content.ts — FAQ (case names and NCT references: notes under CGSO review)"
 copyright: "© Consumer Goods and Services Ombud NPC (a private non-profit company accredited as an ombud under CPA s 82). Quoted, with the source named, under fair dealing for criticism and review, s 12(1)(b) Copyright Act 98 of 1978."
-updated: "2026-11-24"
+updated: "2026-12-17"
 ---
 
 # CGSO Advisory Note 1: Consumer's Rights Regarding Defective Goods
@@ -26,7 +26,7 @@ updated: "2026-11-24"
 
 ## Status of the Note
 
-The CGSO has taken all its Advisory Notes off its own website. Its advisory-notes page (fetched 2026-11-10, and unchanged when fetched again on 2026-11-17) reads: *"Advisory Notes are under review, they will be reuploaded once the review is completed."* Cite it as the Ombud's published 2021 view, withdrawn from the CGSO site pending review, not as current CGSO guidance. The Wayback capture of 2026-02-10 ([20260210143028](https://web.archive.org/web/20260210143028/https://www.cgso.org.za/advisory-notes/), opened 2026-11-23) already carries the same "under review" line and links no notes. The published text remains available on SAFLII ([2021] ZACGSO 1), which is the copy relied on here. It is the Ombud's published interpretive position, not a binding ruling.
+The CGSO has taken all its Advisory Notes off its own website. Its advisory-notes page (fetched 2026-11-10, unchanged on 2026-11-17, and on 2026-12-17 still under the same banner with this Note not listed) reads: *"Advisory Notes are under review, they will be reuploaded once the review is completed."* Cite it as the Ombud's published 2021 view, withdrawn from the CGSO site pending review, not as current CGSO guidance. The Wayback capture of 2026-02-10 ([20260210143028](https://web.archive.org/web/20260210143028/https://www.cgso.org.za/advisory-notes/), opened 2026-11-23) already carries the same "under review" line and links no notes. The published text remains available on SAFLII ([2021] ZACGSO 1), which is the copy relied on here. It is the Ombud's published interpretive position, not a binding ruling.
 
 ## What the site relies on (verbatim, SAFLII, opened 2026-11-10)
 

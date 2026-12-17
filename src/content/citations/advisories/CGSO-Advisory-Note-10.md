@@ -14,7 +14,7 @@ used_in:
   - "src/data/content.ts — TEMPLATES T10 body (applies the Note's 'ought to have realised' price-error test and the election to insist on performance; the letter does not name the Note)"
   - "src/data/content.ts — FAQ (case names and NCT references: notes under CGSO review)"
 copyright: "© Consumer Goods and Services Ombud NPC (a private non-profit company accredited as an ombud under CPA s 82). Quoted, with the source named, under fair dealing for criticism and review, s 12(1)(b) Copyright Act 98 of 1978."
-updated: "2026-11-23"
+updated: "2026-12-17"
 ---
 
 # CGSO Advisory Note 10: E-Commerce
@@ -22,7 +22,7 @@ updated: "2026-11-23"
 
 ## Status of the Note
 
-Published by the CGSO on 1 March 2021 and still public on SAFLII ([2021] ZACGSO 10). The CGSO has since taken all its advisory notes off its own website: its advisory-notes page (fetched 2026-11-10, and unchanged when fetched again on 2026-11-17) says *"Advisory Notes are under review, they will be reuploaded once the review is completed."* Treat this as the Ombud's 2021 published view, not current CGSO guidance.
+Published by the CGSO on 1 March 2021 and still public on SAFLII ([2021] ZACGSO 10). The CGSO has since taken all its advisory notes off its own website: its advisory-notes page (fetched 2026-11-10, unchanged on 2026-11-17, and on 2026-12-17 still under the same banner with this Note not listed) says *"Advisory Notes are under review, they will be reuploaded once the review is completed."* Treat this as the Ombud's 2021 published view, not current CGSO guidance.
 
 ## Verbatim extracts (SAFLII, opened 2026-11-10)
 

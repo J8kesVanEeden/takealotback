@@ -6,7 +6,7 @@ date: "2026-11-11"
 primary_url: "https://www.cgso.org.za/cgso-code/"
 secondary_url: "https://www.cgso.org.za/download/final-gazetted-cgso-code-12-november-2026/?wpdmdl=25224"
 wayback_url_dated: "https://web.archive.org/web/20261117211817/https://www.cgso.org.za/download/final-gazetted-cgso-code-12-november-2026/?wpdmdl=25224"
-metaDescription: "The 2026 CGSO Code, in force from 1 December 2026, replaces the 2015 Code. Registering with the CGSO is mandatory for industry participants (cl 4.2); the Ombud aims to resolve complaints within 60 days of starting its investigation (cl 15.2.5.1)."
+metaDescription: "The 2026 CGSO Code, in force since 1 December 2026, replaced the 2015 Code. Registering with the CGSO is mandatory for industry participants (cl 4.2); the Ombud aims to resolve complaints within 60 days of starting its investigation (cl 15.2.5.1)."
 retrieved: "2026-11-17"
 used_in:
   - "src/data/content.ts — CLAUSES[12] (high-court-jurisdiction) 'CGSO (compulsory scheme)' angle"
@@ -17,7 +17,7 @@ used_in:
   - "src/data/content.ts — TEMPLATES T16 body"
   - "src/data/content.ts — QUICK_HITS[5] (CGSO compulsory) resolution target"
 copyright: "No copyright: s 12(8)(a) Copyright Act 98 of 1978 (official text of a legislative nature)"
-updated: "2026-11-24"
+updated: "2026-12-17"
 ---
 
 # Consumer Goods and Services Industry Code of Conduct, 2026
@@ -27,7 +27,7 @@ The Minister of Trade, Industry and Competition prescribed a new Code for the co
 
 ## Why the site cites this
 
-- From 1 December 2026 it is the primary source for the site's statement that taking part in the CGSO is compulsory, alongside the 2021 *Voltex* judgment, which was decided under the 2015 Code.
+- Since 1 December 2026 it is the primary source for the site's statement that taking part in the CGSO is compulsory, alongside the 2021 *Voltex* judgment, which was decided under the 2015 Code.
 - It changes the Ombud's resolution target: the 2015 Code said "within 60 (sixty) business days of receipt by it" (cl 11.2.5); the 2026 Code says "within 60 (sixty) days from commencement of an investigation" (cl 15.2.5.1). The supplier's 15 business days to respond is unchanged (2015 cl 11.2.7.7; 2026 cl 15.2.7.7). Both clauses are quoted below.
 
 Wayback captures (2026-11-17): the Gazette PDF [20261117211817](https://web.archive.org/web/20261117211817/https://www.cgso.org.za/download/final-gazetted-cgso-code-12-november-2026/?wpdmdl=25224) and the CGSO's Code page [20261117211829](https://web.archive.org/web/20261117211829/https://www.cgso.org.za/cgso-code/).
@@ -72,7 +72,9 @@ Clause 11.2.7.7 (the participant's 15 business days):
 
 ## Timing note
 
-The Notice withdraws the 2015 Code "upon publication" but itself takes effect on 1 December 2026. The site therefore describes the 2015 position as applying until 30 November 2026 and the 2026 Code from 1 December 2026. The CGSO's own process page (`cgso-process-2026-05-07.md`) still showed "60 business days" on 2026-11-17.
+The Notice withdraws the 2015 Code "upon publication" but itself takes effect on 1 December 2026. Until that date the site described both positions. Since 1 December 2026 it gives the 2026 Code's figures and mentions the 2015 Code only as history.
+
+Re-checked 2026-12-17: the CGSO's Code page still lists "FINAL Gazetted CGSO Code- 12 November 2026" as the current Code. The CGSO's own process page (`cgso-process-2026-05-07.md`) still said "60 business days" in a copy dated 2026-12-12. The extracts above are from the PDF as opened on 2026-11-17; the PDF was not re-opened on 2026-12-17.
 
 ## Scope and limits
 
